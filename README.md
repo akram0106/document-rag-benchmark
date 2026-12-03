@@ -4,7 +4,7 @@ Extract PDF pages, embed overlapping 250-word chunks and retrieve supporting pas
 
 ## Academic context and attribution
 
-Akram’s individual implementation. Submitted coursework paperwork listed teammates, who did not contribute to the implementation, according to Akram. Place permitted PDFs under data/<collection>/ and build the index before running rag_query.py. Configure LLM_API_KEY, LLM_MODEL and LLM_BASE_URL locally. GraphRAG end-to-end evaluation is unconfirmed. Original manuals and derived artifacts excluded.
+My individual implementation. Submitted coursework paperwork listed teammates, who did not contribute to the implementation, Place permitted PDFs under data/<collection>/ and build the index before running rag_query.py. Configure LLM_API_KEY, LLM_MODEL and LLM_BASE_URL locally. GraphRAG end-to-end evaluation is unconfirmed. Original manuals and derived artifacts excluded.
 
 ## Run
 
